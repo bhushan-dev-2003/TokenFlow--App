@@ -1,0 +1,43 @@
+.contact-page {
+  padding-bottom: 40px;
+}
+
+.contact-subtitle {
+  color: #6c757d;
+}
+
+.contact-info-card {
+  background-color: #f8f9fa;
+  border-radius: 12px;
+}
+
+.contact-form-card {
+  border-radius: 12px;
+}
+
+.contact-form-card input,
+.contact-form-card textarea {
+  border-radius: 8px;
+}
+
+.contact-form-card button {
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+.contact-info-card h4 {
+  margin-bottom: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+  .contact-info-card {
+    text-align: center;
+  }
+
+  .contact-form-card {
+    margin-top: 10px;
+  }
+
+}

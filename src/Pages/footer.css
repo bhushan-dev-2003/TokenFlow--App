@@ -1,0 +1,43 @@
+/* Footer container */
+.footer {
+  padding: 20px 0; /* top & bottom padding */
+  margin-top: 20px;
+  font-size: 0.9rem;
+  /* height: 300px; */
+   
+}
+
+/* About / Branding */
+.footer-about h5 {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+.footer-about p {
+  margin-bottom: 0;
+}
+
+/* Contact & Social */
+.footer-contact p {
+  margin-bottom: 0.25rem;
+}
+
+/* Social icons spacing */
+.social-icons a {
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+.social-icons a:hover {
+  color: #0d6efd; /* Bootstrap primary color on hover */
+}
+
+
+/* Separator line */
+.footer-separator {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  margin: 10px 0;
+}
+
+/* Bottom text */
+.footer-bottom {
+  font-size: 0.85rem;
+}

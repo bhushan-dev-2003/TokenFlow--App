@@ -1,0 +1,303 @@
+/* Sidebar styles */
+.sidebar {
+  background-color: #f8f9fa; /* Light gray background */
+  min-height: 80vh;
+  border-radius: 10px;
+  padding: 20px 10px;
+  transition: all 0.3s ease;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-link {
+  cursor: pointer;
+  font-weight: 500;
+  color: #495057;
+  padding: 12px 20px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.sidebar-link:hover {
+  background: linear-gradient(90deg, #6c63ff, #00bfff);
+  color: white;
+  transform: translateX(5px);
+}
+
+.sidebar-link.active {
+  background: linear-gradient(90deg, #007bff, #00c6ff);
+  color: white;
+  font-weight: 600;
+}
+
+/* Content area */
+.content-area {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  min-height: 80vh;
+  box-shadow: 0 0 15px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .sidebar {
+    min-height: auto;
+    margin-bottom: 20px;
+  }
+  .sidebar-link {
+    text-align: center;
+  }
+}
+
+
+/* card */
+
+.call-btn:hover {
+  background: linear-gradient(90deg, #2575fc, #6a11cb);
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.call-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 0.2rem rgba(38, 143, 255, 0.5);
+}
+
+.card-title {
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 25px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+} 
+.call-card {
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  border-radius: 15px;
+  padding: 30px 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.call-message {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  display: inline-block;
+  animation: fadeInOut 3s forwards;
+}
+
+/* Success message */
+.call-message.success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+/* Error message */
+.call-message.error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* Fade in/out animation */
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: translateY(-10px); }
+  10% { opacity: 1; transform: translateY(0); }
+  90% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-10px); }
+}
+
+
+/* serve */
+
+/* Card Styling */
+.current-card {
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  border-radius: 15px;
+  padding: 30px 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.current-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Token Display */
+.token-display {
+  font-size: 60px;
+  font-weight: 700;
+  color: #fff;
+  margin: 20px 0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+  animation: pop 0.5s ease-in-out;
+}
+
+/* Serve Button */
+.serve-btn {
+  background: linear-gradient(90deg, #43e97b, #38f9d7);
+  border: none;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border-radius: 50px;
+  padding: 12px 25px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  color: #fff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.serve-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.serve-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Pop-up messages */
+.call-message {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  display: inline-block;
+  animation: fadeInOut 3s forwards;
+}
+
+.call-message.success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.call-message.error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* Animations */
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: translateY(-10px); }
+  10% { opacity: 1; transform: translateY(0); }
+  90% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-10px); }
+}
+
+@keyframes pop {
+  0% { transform: scale(0.5); opacity: 0; }
+  50% { transform: scale(1.2); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* tokenQueue */
+
+/* Token Queue Card */
+.token-queue {
+  background: linear-gradient(135deg, #f0f4ff, #e6f7ff);
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  transition: all 0.3s;
+}
+
+.queue-title {
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.queue-table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table-header {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  color: white;
+  font-weight: 600;
+}
+
+.queue-row:hover {
+  background: rgba(38, 143, 255, 0.1);
+  transform: scale(1.02);
+  transition: all 0.2s ease-in-out;
+}
+
+.no-tokens {
+  font-weight: 600;
+  color: #555;
+}
+
+/* Badge Styling (optional extra) */
+.badge {
+  font-size: 0.9rem;
+  padding: 0.4em 0.8em;
+  text-transform: uppercase;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+/* profile */
+
+.counter-profile-card {
+  background: linear-gradient(135deg, #ffe29f, #ffa99f);
+  border-radius: 15px;
+  padding: 25px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.counter-profile-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+
+
+/* live tokens  */
+
+.display-card {
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  margin-bottom: 20px;
+  background: linear-gradient(145deg, #f7f7f7, #e2e2e2);
+}
+
+.current-token {
+  font-size: 80px;
+  color: #007bff;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+.table-responsive {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.table th, .table td {
+  text-align: center;
+  vertical-align: middle;
+  font-size: 18px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
